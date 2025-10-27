@@ -1,0 +1,25 @@
+# Entorno virtual de Python
+venv/
+env/
+ENV/
+.venv/
+.env
+
+# Archivos de Django
+*.pyc
+__pycache__/
+db.sqlite3
+media/
+staticfiles/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de Vite / Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+dist/
